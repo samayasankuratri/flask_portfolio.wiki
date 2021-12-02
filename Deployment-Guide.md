@@ -8,9 +8,8 @@ Deployment process
 * Build and Validate Gunicorn and Nginx configuration files.
 * Register the public IP address to a Domain.
 
-Pushing Code
+Frequency
+* Scrum Master or TO will take over if Deployment manager is absent.
 * All git commits will need to be added to the deployed website through terminal (git pull).
-
-
-
-
+* Commits should be pushed before the deadline to ensure that there are no problems.
+* Website should be updated twice a week.
