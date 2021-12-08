@@ -6,4 +6,3 @@ StudyRoom: Background Music (Rain, Ambience, Lofi, Jazz), Background Image, Imbe
 Planner: To-Do List, Calendar, Notepad, Reminders
 
 WireFrame
-/Users/alicetang/Desktop/Screen Shot 2021-12-08 at 12.21.23 PM.png
