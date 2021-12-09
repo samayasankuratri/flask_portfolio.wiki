@@ -1,4 +1,3 @@
-# Welcome to our Contributing Guide
 ## About Pull Request
 When you're finished with the changes, create a pull request, also known as a PR.
 
