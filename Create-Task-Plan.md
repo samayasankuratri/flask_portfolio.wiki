@@ -5,4 +5,7 @@
 * Procedural abstraction
 * Algorithm implementation
 
-Plan for create task will be in pair journals and completed by Friday morning. 
+Goal was to implement these different types of code into our technicals so that they easily blend into our website's purpose, but the Scrum Team can still have code ready to show for the Create Task. 
+
+Data Abstraction Idea: 
+* 
