@@ -6,4 +6,6 @@ StudyRoom: Background Music (Rain, Ambience, Lofi, Jazz), Background Image, Imbe
 Planner: To-Do List, Calendar, Notepad, Reminders
 
 WireFrame
-![StudyOwl homepage wireframe (light and dark mode)](https://github.com/samayass/flask_portfolio/blob/b8009841604c3f318588dc27f427b64bd59be7bf/githubimages/homeWF.png)
+![StudyOwl homepage wireframes (light and dark mode)](https://github.com/samayass/flask_portfolio/blob/b8009841604c3f318588dc27f427b64bd59be7bf/githubimages/homeWF.png)
+![StudyOwl study room wireframes](https://github.com/samayass/flask_portfolio/blob/fcc19352ffe98689a3a0a7f73edc57bcb22b6af5/githubimages/studyroomWF.png)
+
