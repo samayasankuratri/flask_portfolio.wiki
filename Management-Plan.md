@@ -9,3 +9,6 @@
 
 4. What actions will you  take this Trimester to get better at managing merge or commit problems?
      **We did create this new commit system in our Scrum Team based off of past experiences with errors after committing towards the end of the week. This new system allows us communicate throughout the week much better and solve commit errors without the stress of approaching deadlines**
+
+Screenshots with Current Progress:
+- [Link to Current Homepages (Individual)](https://docs.google.com/document/d/1Sw2xwfG2hoZIYWo2vXowIzV0OdMeL_3kvkRdB6amRJ8/edit?usp=sharing)
