@@ -14,7 +14,17 @@ Frequency
 * Commits should be pushed 2 days before the deadline to ensure that there are no problems.
 * Website should be updated twice a week.
 
-Nginx File
-https://github.com/samayass/flask_portfolio/blob/19db49c15ac3cd4576775ed8307048efc1c537a1/static/img/PXL_20211216_205446048.jpg
-
+How to Update Deployed Website
+* Log into VNC viewer and open terminal on the raspberry pi
+* check the present working directory (pwd)
+* If already in flask_portfolio do not do the next step
+* If it says pi/home type "cd flask_portfolio" to change the directory
+* Then type git stash to stash any local changed
+* Now type git pull
+* Once all the code is pulled restart the service file with these commands
+* sudo systemctl start studyowl.service
+* sudo systemctl enable studyowl.service
+* sudo systemctl status studyowl.service
+* Next type source studyowl/bin/activate to activate the virtual environment
+* Then type python main.py to start the website again with updated code
 
