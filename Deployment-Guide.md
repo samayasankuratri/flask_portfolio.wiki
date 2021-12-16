@@ -13,3 +13,5 @@ Frequency
 * All git commits will need to be added to the deployed website through terminal (git pull).
 * Commits should be pushed 2 days before the deadline to ensure that there are no problems.
 * Website should be updated twice a week.
+
+
