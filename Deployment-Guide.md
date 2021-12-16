@@ -14,4 +14,7 @@ Frequency
 * Commits should be pushed 2 days before the deadline to ensure that there are no problems.
 * Website should be updated twice a week.
 
+Nginx File
+https://github.com/samayass/flask_portfolio/blob/19db49c15ac3cd4576775ed8307048efc1c537a1/static/img/PXL_20211216_205446048.jpg
+
 
