@@ -40,6 +40,7 @@ About Branches
 * Once you're satisfied with your work, you can open a pull request to merge the changes in the current branch (the head branch) into another branch (the base branch). For more information, [creating/merging pull requests](https://docs.google.com/document/d/1CdJLA25hYVPAbpzplLJPiQwwRcB6fx_Z1bTE1DYjWaU/edit).
 
 [About Pull Requests](https://docs.google.com/document/d/1CdJLA25hYVPAbpzplLJPiQwwRcB6fx_Z1bTE1DYjWaU/edit#)
+
 Creating a pull request:
 * Create a pull request to propose and collaborate on changes to a repository. These changes are proposed in a branch, which ensures that the default branch only contains finished and approved work.
 * When thinking about branches, remember that the base branch is where changes should be applied, the head branch contains what you would like to be applied.
