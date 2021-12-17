@@ -57,8 +57,8 @@ Change the compare branch to your own branch(find your name)
 [Merging a pull request](https://docs.google.com/document/d/1CdJLA25hYVPAbpzplLJPiQwwRcB6fx_Z1bTE1DYjWaU/edit#bookmark=id.erji041d4xwl)
 * Merge a pull request into the upstream branch when work is completed. Anyone with push access to the repository can complete the merge.
 * In a pull request, you propose that changes you've made on a head branch should be merged into a base branch. By default, any pull request can be merged at any time, unless the head branch is in conflict with the base branch. 
-1.Under your repository name, click  Pull requests.
-2.In the "Pull Requests" list, click the pull request you'd like to merge.
+1. Under your repository name, click  Pull requests.
+2. In the "Pull Requests" list, click the pull request you'd like to merge.
 3. Merge all of the commits into the base branch by clicking Merge pull request. If the Merge pull request option is not shown, then click the merge drop down menu and select Create a merge commit.
 4. Click Confirm merge.
 5. Optionally, you can delete the branch after you merge. This keeps the list of branches in your repository tidy. And you can create new pull requests once you start working on another feature or etc.
