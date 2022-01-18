@@ -8,7 +8,7 @@
 1. Web API, REST, [FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225), Async, Request, Response
 1. [Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)
 1. MVC
-1. Code Sequence, [Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246), Procedural Abstraction
+1. Code Sequence, [Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246), [Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)
 1. OOP, Class, Attribute, Method, Object
 1. [CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)
 1. Sort, Search-Linear/Binary
