@@ -6,7 +6,7 @@
 1. Protocol, TCP/IP, HTTP, [GET](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/main.py#L29), POST
 1. Library, Dependencies, Import
 1. Web API, REST, [FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225), Async, Request, Response
-1. Blueprints
+1. [Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)
 1. MVC
 1. Code Sequence, Procedures/Functions, Procedural Abstraction
 1. OOP, Class, Attribute, Method, Object
