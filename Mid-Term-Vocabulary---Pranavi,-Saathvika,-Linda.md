@@ -12,6 +12,9 @@
   * Distributed computing links multiple servers in a network in order to share data/coordinate processing power
 * Protocol, TCP/IP, HTTP, GET, POST
 * Library, Dependencies, Import
+  * A library is a resource that contains a collection of prewritten code or documentation that helps users with tasks
+  * Dependencies (aka coupling) is when an object can use the function of another object
+  * Import allows one to use data from another application by transferring the data to another one. 
 * Web API, REST, FETCH, Async, Request, Response
 * Blueprints
 * MVC
