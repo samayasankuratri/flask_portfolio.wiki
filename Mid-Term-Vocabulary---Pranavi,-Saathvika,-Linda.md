@@ -3,7 +3,7 @@
   * Bits are the most basic unit of information and is a binary digit
   * Nibble is ½ of a byte, or 4 bits
   * Byte is a data unit that is 8 bits long
-* * Data, Data Abstraction
+* Data, Data Abstraction
   * Data - information (e.g. text/string, number/integer, characters, boolean/true or false, pictures, videos, sound, etc.)
   * Data Abstraction - simplification of complexity of data; hide the details to make it easier to develop and maintain a program
 * Lossless/Lossy Compression
