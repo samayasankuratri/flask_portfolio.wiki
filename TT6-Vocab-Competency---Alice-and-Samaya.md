@@ -1,5 +1,6 @@
 1. Binary/Hexadecimal, Bit, Nibble, Byte
-1. Data, [Data Abstraction](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/templates/flashcards.html#L14)
+1. Data, Data Abstraction
+```<button id="flip" type="button" value="Flip" onclick="flash()">```
 1. Lossless/Lossy Compression
 1. [Metadata](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/templates/alice.html#L27)
 1. Computer Network, Parallel/Distributed computing
