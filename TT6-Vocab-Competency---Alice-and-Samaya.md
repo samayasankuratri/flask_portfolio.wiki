@@ -31,7 +31,8 @@
 1. [Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246), 
 1. [Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)
 1. OOP, 
-1. [Class](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L10), 
+1. Class
+```<div class="maincontainer">```
 1. Attribute
 ```<img src="/static/img/samaya_with_mask.jpg"/>```
 1. Method, 
