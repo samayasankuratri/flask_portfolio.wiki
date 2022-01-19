@@ -1,4 +1,8 @@
 * Binary/Hexadecimal, Bit, Nibble, Byte
+  * Binary and Hexadecimal are both numbering systems that process information by sequences of 1 and 0 (binary) or by bits. 
+  * Bits are the most basic unit of information and is a binary digit
+  * Nibble is ½ of a byte, or 4 bits
+  * Byte is a data unit that is 8 bits long
 * Data, Data Abstraction
 * Lossless/Lossy Compression
 * Metadata
