@@ -5,7 +5,8 @@
 1. Data 
 1. Data Abstraction ```<button id="flip" type="button" value="Flip" onclick="flash()">```
 1. Lossless/Lossy Compression
-1. [Metadata](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/templates/alice.html#L27)
+1. Metadata
+```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```
 1. Computer Network
 1. Parallel/Distributed computing
 1. Protocol, 
