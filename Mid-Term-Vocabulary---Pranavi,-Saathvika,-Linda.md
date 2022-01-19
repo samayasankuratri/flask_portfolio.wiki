@@ -7,6 +7,9 @@
 * Lossless/Lossy Compression
 * Metadata
 * Computer Network, Parallel/Distributed computing
+  * Computer network is when multiple computers share resources (provided by network nodes)
+  * Parallel computing process tasks in a single computer using multiple processors 
+  * Distributed computing links multiple servers in a network in order to share data/coordinate processing power
 * Protocol, TCP/IP, HTTP, GET, POST
 * Library, Dependencies, Import
 * Web API, REST, FETCH, Async, Request, Response
