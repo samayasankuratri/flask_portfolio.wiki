@@ -12,7 +12,8 @@
 1. Protocol, 
 1. TCP/IP, 
 1. HTTP, 
-1. [GET](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/main.py#L29), 
+1. GET
+```response = requests.request("GET", url, headers=headers)```
 1. POST
 1. Library, 
 1. [Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245), 
