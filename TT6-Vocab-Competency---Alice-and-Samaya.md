@@ -22,7 +22,8 @@
 1. REST, 
 1. [FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225), 
 1. Async, 
-1. [Request](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L29)
+1. Request
+```response = requests.request("GET", url, headers=headers)```
 1. Response
 1. [Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)
 1. MVC
