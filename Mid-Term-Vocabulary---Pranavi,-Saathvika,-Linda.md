@@ -1,4 +1,4 @@
-* 1.Binary/Hexadecimal, Bit, Nibble, Byte
+* Binary/Hexadecimal, Bit, Nibble, Byte
 * Data, Data Abstraction
 * Lossless/Lossy Compression
 * Metadata
