@@ -25,6 +25,8 @@
   * Dependencies (aka coupling) is when an object can use the function of another object
   * Import allows one to use data from another application by transferring the data to another one. 
 * Web API, REST, FETCH, Async, Request, Response
+  * Web API (application programming interface) is an interface with functions that allow programmers to have specific features/data
+  * REST (representational state transfer) API conforms to the constraints of REST style and allows for interaction with RESTful web services
 * Blueprints
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
