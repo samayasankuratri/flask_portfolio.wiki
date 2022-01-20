@@ -13,7 +13,7 @@
 | Protocol    | Text        | And more      |
 | TCP/IP      | Text        | And more      |
 | HTTP        | Text        | And more      |
-| GET         | Text        | And more      |
+| GET         |```response = requests.request("GET", url, headers=headers)```| And more      |
 | POST        | Text        | And more      |
 | Library     | Text        | And more      |
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
@@ -24,9 +24,11 @@
 | Async       | Text        | And more      |
 | Request     | Text        | And more      |
 | Response    | ```response = requests.request("GET", url, headers=headers)```| And more|
-| Blueprints  | Text        | And more      |
+| Blueprints  |[Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)| And more|
+| MVC         | Text        | And more      |
 | Code Sequence | Text        | And more      |
 | Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| And more      |
+| Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
 | OOP         | Text        | And more      |
 | Class       |```<div class="maincontainer">```| And more      |
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
@@ -35,29 +37,3 @@
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
 | Sort        | Text        | And more      |
 | Search-Linear/Binary | Text        | And more      |
-
-
-1. Data Abstraction ```<button id="flip" type="button" value="Flip" onclick="flash()">``` <br>
-Data Abstraction is 
-1. Lossless/Lossy Compression 
-1. Metadata
-```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```
-1. Computer Network
-1. Parallel/Distributed computing
-1. Protocol 
-1. TCP/IP 
-1. HTTP
-1. GET
-```response = requests.request("GET", url, headers=headers)```
-1. POST !
-1. Library !
-1. REST !
-1. Async 
-1. Request !
-```response = requests.request("GET", url, headers=headers)```
-1. Response !
-1. [Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)
-1. MVC
-1. Code Sequence !
-1. [Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)
-1. OOP !
