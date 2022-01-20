@@ -26,7 +26,7 @@
   * A library is a resource that contains a collection of prewritten code or documentation that helps users with tasks
   * Dependencies (aka coupling) is when an object can use the function of another object
   * Import allows one to use data from another application by transferring the data to another one. 
-* Web API, REST, FETCH, Async, Request, Response
+* Web API, REST, [FETCH], Async, Request, Response (https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/saathvika.html#L17)
   * Web API (application programming interface) is an interface with functions that allow programmers to have specific features/data
   * REST (representational state transfer) API conforms to the constraints of REST style and allows for interaction with RESTful web services
   * FETCH API simply is a fetching resources interface that accesses/manipulates resources asynchronously across a network
