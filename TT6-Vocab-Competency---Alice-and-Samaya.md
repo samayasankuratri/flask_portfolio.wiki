@@ -9,7 +9,7 @@
 | Lossless/Lossy Compression| Text        |Lossy compression is making the files more compressed by discarding data that is considered not noticeable. Lossless compression is valuing the quality of the data rather than the size, and the data is kept identical when compressed.|
 | Metadata    |```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```|Data that gives information about more data.|
 | Computer Network| Text        | And more      |
-| Parallel/Distributed computing| Text        | And more      |
+| Parallel/Distributed computing|- | Parallel computing is where several processers preform tasks at the same time. Distributed computing is where the tasks are distributed between the processers to reach the same goal.|
 | Protocol    | -           | And more      |
 | TCP/IP      | -           | And more      |
 | HTTP        | -           | And more      |
@@ -19,7 +19,7 @@
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
 | Import      |[Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)| And more|
 | Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| And more|
-| REST        | !           | And more      |
+| REST        |             | And more      |
 | FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| And more|
 | Async       | !           | And more      |
 | Request     | !           | And more      |
