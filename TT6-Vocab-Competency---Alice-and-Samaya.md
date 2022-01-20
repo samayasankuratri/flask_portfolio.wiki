@@ -22,8 +22,8 @@
 | REST        |  -           | It is an API which uses HTTP requests to use and access data. A RESTful API interacts with other RESTful services.|
 | FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| It is an API which makes HTTP requests to servers.|
 | Async       | -           | And more      |
-| Request     | ```response = requests.request("GET", url, headers=headers)``` |The computer requests the data |
-| Response    | ```response = requests.request("GET", url, headers=headers)```| The computer responds to the request |
+| Request     | ```response = requests.request("GET", url, headers=headers)``` |The program requests for data |
+| Response    | ```response = requests.request("GET", url, headers=headers)```| The program responds to the request for data |
 | Blueprints  |[Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)| And more|
 | MVC         | -           | MVC stands for Model - View - Controller. It is a pattern that is used to develop new interfaces. Model = data. View = user interface. Controller = process handling input. It provides the fundamental pieces needed for designing a program.|
 | Code Sequence | -         | Specific steps carried out in order.      |
