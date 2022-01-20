@@ -1,7 +1,7 @@
 | Term        | Examples    | Definition    |
 | :----:     |    :----:   |    :----:     |
 | Binary/Hexadecimal| ![Pic](https://www.maketecheasier.com/assets/uploads/2017/06/decimal-binary-hexadecimal-comparison.png) | Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.|
-| Bit         | ![pic](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.dataunitconverter.com%2Fblog%2Fbit-nibble-byte&psig=AOvVaw3Ja8h8TAFZOUzDEUF1eEuY&ust=1642792076446000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKDW4sqDwfUCFQAAAAAdAAAAABAO)           | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
+| Bit         | ![pic](https://www.dataunitconverter.com/blog/images/bit-nibble-byte-1.png) | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
 | Nibble      | refer to example image for Bit | 1 Nibble is equal to 4 bits.|
 | Byte        | refer to example image for Bit | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
 | Data        |```x=10```| Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
