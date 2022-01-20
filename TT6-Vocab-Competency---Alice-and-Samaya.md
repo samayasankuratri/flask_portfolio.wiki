@@ -4,7 +4,7 @@
 | Bit         | -           | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
 | Nibble      | -           | 1 Nibble is equal to 4 bits.|
 | Byte        | -           | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
-| Data        | !           | Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
+| Data        |```x=10```           | Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
 | Data Abstraction| ```<button id="flip" type="button" value="Flip" onclick="flash()">```|Simplified version of data and only providing the necessary details for the program.|
 | Lossless/Lossy Compression| Text        |Lossy compression is making the files more compressed by discarding data that is considered not noticeable. Lossless compression is valuing the quality of the data rather than the size, and the data is kept identical when compressed.|
 | Metadata    |```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```|Data that gives information about more data.|
