@@ -27,6 +27,10 @@
 * Web API, REST, FETCH, Async, Request, Response
   * Web API (application programming interface) is an interface with functions that allow programmers to have specific features/data
   * REST (representational state transfer) API conforms to the constraints of REST style and allows for interaction with RESTful web services
+  * FETCH API simply is a fetching resources interface that accesses/manipulates resources asynchronously across a network
+  * Async API is a application programming interface that returns data for requests at a later time, it executes along with the program and when the call returns, a “callback” function is executed
+  * API request is when an API provides a structured path for the application to gain the capabilities of another application
+  * API response is the response to the request that is sent, a message the server receives 
 * Blueprints
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
