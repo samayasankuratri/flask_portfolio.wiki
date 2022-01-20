@@ -9,7 +9,7 @@
       bits = bits + document.getElementById('digit' + i).value;
     }
     return bits;```
-* Data, Data Abstraction
+* Data, [Data Abstraction](https://github.com/samayass/flask_portfolio/commit/b3366dbb9d8228090746ac992f8b7d90695f255b#:~:text=let%20time%20%3D%20new,sec%20%3D%20time.getSeconds()%3B)
   * Data - information (e.g. text/string, number/integer, characters, boolean/true or false, pictures, videos, sound, etc.)
   * Data Abstraction - simplification of complexity of data; hide the details to make it easier to develop and maintain a program
 * Lossless/Lossy Compression
@@ -43,7 +43,7 @@
   * A way to construct or extend an application, makes sure code is cleaner, and that main.py doesn't get cluttered
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
-* Code Sequence, Procedures/Functions, Procedural Abstraction
+* Code Sequence, [Procedures/Functions](https://github.com/samayass/flask_portfolio/commit/b3366dbb9d8228090746ac992f8b7d90695f255b#:~:text=code%20from%20Shreya-,function%20changeImage()%20%7B,%7D,-//Random%20Motivational%20Quote), Procedural Abstraction
   * Sequence - the computer runs the code in order, from the top to the bottom, one line at a time
   * Procedure - a group of programming instructions that has a purpose (Procedure in JavaScript - function; Procedure in Python - def)
   * Procedural Abstraction - allows procedure to be used without needing to know the details of how it works (the name tells you what the procedure does and you can just use it by naming the procedure) 
