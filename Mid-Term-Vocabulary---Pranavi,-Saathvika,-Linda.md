@@ -21,7 +21,7 @@
   * Computer network is when multiple computers share resources (provided by network nodes)
   * Parallel computing process tasks in a single computer using multiple processors 
   * Distributed computing links multiple servers in a network in order to share data/coordinate processing power
-* Protocol, TCP/IP, HTTP, [GET](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/pranavi.html#L70-L81), POST
+* Protocol, TCP/IP, HTTP, [GET](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/pranavi.html#L70-L81), [POST](https://github.com/samayass/flask_portfolio/blob/main/templates/search.html#:~:text=%7D%3B-,//%20fetch%20call%20with%20header%20options,%7D),-//%20async%20then%20replies)
   * TCP/IP are communication protocols used to connect computer systems in a network
   * Transmission Control Protocol (TCP) 
   * Internet Protocol (IP)
@@ -44,11 +44,10 @@
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
   * The “model, view, control” design pattern which is used to describe the relationship between user interfaces and databases
-* Code Sequence, [Procedures/Functions](https://github.com/samayass/flask_portfolio/commit/b3366dbb9d8228090746ac992f8b7d90695f255b#:~:text=code%20from%20Shreya-,function%20changeImage()%20%7B,%7D,-//Random%20Motivational%20Quote), Procedural Abstraction
+* [Code Sequence](https://github.com/samayass/flask_portfolio/blob/main/templates/crudtable.html#:~:text=%3C!%2D%2D%20Loop%20through%20rows,%7B%25%20endfor%20%25%7D), [Procedures/Functions](https://github.com/samayass/flask_portfolio/commit/b3366dbb9d8228090746ac992f8b7d90695f255b#:~:text=code%20from%20Shreya-,function%20changeImage()%20%7B,%7D,-//Random%20Motivational%20Quote), Procedural Abstraction
   * Sequence - the computer runs the code in order, from the top to the bottom, one line at a time
   * Procedure - a group of programming instructions that has a purpose (Procedure in JavaScript - function; Procedure in Python - def)
   * Procedural Abstraction - allows procedure to be used without needing to know the details of how it works (the name tells you what the procedure does and you can just use it by naming the procedure) 
-
 * [OOP](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/palindrome.py#L4-L16), Class, Attribute, Method, Object 
   * OOP or object-oriented programming is a computer programming model that focuses mostly on objects and classes
   * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type ```<div class="container" id="todo-list">```
@@ -62,6 +61,3 @@
   * Sort - rearrange/organize items/data into a certain order (easier to read, more efficient, easier to implement search algorithm)
   * Linear Search (or sequential search) - searching one by one (sequentially) until you find the item (not as efficient as binary search)
   * Binary Search - split the whole sorted list of items into two halves/from the middle, you can check if it matches and if it doesn't, then whether the item is before or after this middle item, then you can eliminate half of the items and repeat the process until you find the item.
-
-
-  
