@@ -1,10 +1,10 @@
 | Term        | Examples    | Definition    |
-| :---        |    :----:   |          ---: |
-| Binary/Hexadecimal| Title       | Here's this   |
-| Bit         | Text        | And more      |
-| Nibble      | Text        | And more      |
-| Byte        | Text        | And more      |
-| Data        | Text        | And more      |
+| :---        |    :----:   |    :----:     |
+| Binary/Hexadecimal| Title | Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.|
+| Bit         | Text        | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
+| Nibble      | Text        | 1 Nibble is equal to 4 bits.|
+| Byte        | Text        | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
+| Data        | Text        | Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
 | Data Abstraction| Text        | And more      |
 | Lossless/Lossy Compression| Text        | And more      |
 | Metadata    | Text        | And more      |
@@ -37,16 +37,6 @@
 | Search-Linear/Binary | Text        | And more      |
 
 
-1. Binary/Hexadecimal ! <br>
-Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.
-1. Bit <br>
-A bit is a unit of information for the computer which is usually portrayed as 0 or 1.
-1. Nibble <br>
-1 Nibble is equal to 4 bits.
-1. Byte <br>
-1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.
-1. Data ! <br>
-Data is information which is stored in a computer. Data is communicated or interpreted by a computer.
 1. Data Abstraction ```<button id="flip" type="button" value="Flip" onclick="flash()">``` <br>
 Data Abstraction is 
 1. Lossless/Lossy Compression 
