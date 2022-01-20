@@ -26,12 +26,15 @@
 | Response    | Text        | And more      |
 | Blueprints  | Text        | And more      |
 | Code Sequence | Text        | And more      |
-| Web API     | Text        | And more      |
-| Web API     | Text        | And more      |
-| Web API     | Text        | And more      |
-| Web API     | Text        | And more      |
-| Web API     | Text        | And more      |
-| Web API     | Text        | And more      |
+| Procedures/Functions| Text        | And more      |
+| OOP         | Text        | And more      |
+| Class       | Text        | And more      |
+| Attribute   | Text        | And more      |
+| Method      | Text        | And more      |
+| Object      | Text        | And more      |
+| CRUD        | Text        | And more      |
+| Sort        | Text        | And more      |
+| Search-Linear/Binary | Text        | And more      |
 
 
 1. Binary/Hexadecimal ! <br>
