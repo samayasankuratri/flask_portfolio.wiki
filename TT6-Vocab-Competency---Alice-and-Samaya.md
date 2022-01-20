@@ -1,39 +1,39 @@
 | Term        | Examples    | Definition    |
 | :---        |    :----:   |    :----:     |
-| Binary/Hexadecimal| Title | Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.|
-| Bit         | Text        | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
-| Nibble      | Text        | 1 Nibble is equal to 4 bits.|
-| Byte        | Text        | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
-| Data        | Text        | Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
+| Binary/Hexadecimal| !     | Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.|
+| Bit         | -           | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
+| Nibble      | -           | 1 Nibble is equal to 4 bits.|
+| Byte        | -           | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
+| Data        | !           | Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
 | Data Abstraction| ```<button id="flip" type="button" value="Flip" onclick="flash()">```| And more      |
 | Lossless/Lossy Compression| Text        | And more      |
 | Metadata    |```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```| And more      |
 | Computer Network| Text        | And more      |
 | Parallel/Distributed computing| Text        | And more      |
-| Protocol    | Text        | And more      |
-| TCP/IP      | Text        | And more      |
-| HTTP        | Text        | And more      |
+| Protocol    | -           | And more      |
+| TCP/IP      | -           | And more      |
+| HTTP        | -           | And more      |
 | GET         |```response = requests.request("GET", url, headers=headers)```| And more      |
-| POST        | Text        | And more      |
-| Library     | Text        | And more      |
+| POST        | !           | And more      |
+| Library     | !           | And more      |
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
 | Import      |[Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)| And more|
 | Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| And more|
-| REST        | Text        | And more      |
+| REST        | !           | And more      |
 | FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| And more|
-| Async       | Text        | And more      |
-| Request     | Text        | And more      |
+| Async       | !           | And more      |
+| Request     | !           | And more      |
 | Response    | ```response = requests.request("GET", url, headers=headers)```| And more|
 | Blueprints  |[Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)| And more|
-| MVC         | Text        | And more      |
-| Code Sequence | Text        | And more      |
+| MVC         | !           | And more      |
+| Code Sequence | !         | And more      |
 | Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| And more      |
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
-| OOP         | Text        | And more      |
+| OOP         | !           | And more      |
 | Class       |```<div class="maincontainer">```| And more      |
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
-| Method      | Text        | And more      |
-| Object      | Text        | And more      |
+| Method      | !           | And more      |
+| Object      | !           | And more      |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
-| Sort        | Text        | And more      |
-| Search-Linear/Binary | Text        | And more      |
+| Sort        | -           | And more      |
+| Search-Linear/Binary | -  | And more      |
