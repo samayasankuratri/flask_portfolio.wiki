@@ -35,5 +35,5 @@
 | Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class.       |
 | Object      | !           | In OOP, an object is an abstract data type created by a developer. Each object is an instance of a particular class with the class's own methods and data variables.      |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| CRUD is an acronym that stands for create, read, update, and delete. These are the four most basic operations necessary to implement a database system. They are also necessary for interacting with databases.   |
-| Sort        | -           | And more      |
+| Sort        | -           | the process of organizing data in a particular order that makes it easier to find information.      |
 | Search-Linear/Binary | -  | And more      |
