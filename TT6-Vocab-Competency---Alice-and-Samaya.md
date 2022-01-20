@@ -32,8 +32,8 @@
 | OOP         | !           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
 | Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating objects. It defines the methods and variables in a particular kind of object      |
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
-| Method      | !           | In OOP, a method is a function that is defined as part of a class and included in any object of that class.       |
-| Object      | !           | And more      |
+| Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class       |
+| Object      | !           | In OOP, an object is an abstract data type created by a developer      |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
 | Sort        | -           | And more      |
 | Search-Linear/Binary | -  | And more      |
