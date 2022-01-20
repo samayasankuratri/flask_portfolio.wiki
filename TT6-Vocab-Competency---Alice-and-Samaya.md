@@ -21,7 +21,7 @@
 | Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| API stands for Application Program Interface. It is commands, functions and protocols used to create code which will interact with other systems.|
 | REST        |  -           | It is an API which uses HTTP requests to use and access data. A RESTful API interacts with other RESTful services.|
 | FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| It is an API which makes HTTP requests to servers.|
-| Async       | -           | And more      |
+| Async       | -           | Asynchronous (async) programming allows a block of code to be executed without stopping the entire thread where the it is being run because async means that multiple events can be executed at the same time, and it is not necessary for one event to finish in order to move on to the next one.     |
 | Request     | ```response = requests.request("GET", url, headers=headers)``` |The program requests for data |
 | Response    | ```response = requests.request("GET", url, headers=headers)```| The program responds to the request for data |
 | Blueprints  |[Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)| And more|
