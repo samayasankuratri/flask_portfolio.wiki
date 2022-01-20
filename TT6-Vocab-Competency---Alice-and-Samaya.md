@@ -1,6 +1,6 @@
 | Term        | Examples    | Definition    |
 | :----:     |    :----:   |    :----:     |
-| Binary/Hexadecimal| !     | Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.|
+| Binary/Hexadecimal| -     | Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.|
 | Bit         | -           | A bit is a unit of information for the computer which is usually portrayed as 0 or 1.|
 | Nibble      | -           | 1 Nibble is equal to 4 bits.|
 | Byte        | -           | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
