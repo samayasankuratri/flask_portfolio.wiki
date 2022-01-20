@@ -27,7 +27,7 @@
 | Blueprints  |[Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)| And more|
 | MVC         | !           | MVC stands for Model - View - Controller. It is a pattern that is used to develop new interfaces. Model = data. View = user interface. Controller = process handling input. It provides the fundamental pieces needed for designing a program.|
 | Code Sequence | !         | And more      |
-| Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| And more      |
+| Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| Functions are the relationship between a defined value and a variable. Functions have both inputs and outputs as well as parameters which are like guidelines for the function. A procedure is a set of instructions which tells the computer how to run the program. |
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
 | OOP         | !           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
 | Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating objects. It defines the methods and variables in a particular kind of object      |
