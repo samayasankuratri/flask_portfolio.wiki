@@ -31,7 +31,7 @@
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
 | OOP         | !           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
 | Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating objects. It defines the methods and variables in a particular kind of object      |
-| Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
+| Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| In OOP, an attribute is a piece of data stored inside a class that represent the different properties of the class.     |
 | Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class.       |
 | Object      | !           | In OOP, an object is an abstract data type created by a developer. Each object is an instance of a particular class with the class's own methods and data variables.      |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
