@@ -29,7 +29,7 @@
 | Code Sequence | !         | And more      |
 | Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| And more      |
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
-| OOP         | !           | And more      |
+| OOP         | !           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
 | Class       |```<div class="maincontainer">```| And more      |
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
 | Method      | !           | And more      |
