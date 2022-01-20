@@ -34,6 +34,6 @@
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| In OOP, an attribute is a piece of data stored inside a class that represent the different properties of the class.     |
 | Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class.       |
 | Object      | !           | In OOP, an object is an abstract data type created by a developer. Each object is an instance of a particular class with the class's own methods and data variables.      |
-| CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
+| CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| CRUD is an acronym that stands for create, read, update, and delete. These are the four most basic operations necessary to implement a database system. They are also necessary for interacting with databases.   |
 | Sort        | -           | And more      |
 | Search-Linear/Binary | -  | And more      |
