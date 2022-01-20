@@ -33,7 +33,7 @@
   * Async API is a application programming interface that returns data for requests at a later time, it executes along with the program and when the call returns, a “callback” function is executed
   * API request is when an API provides a structured path for the application to gain the capabilities of another application
   * API response is the response to the request that is sent, a message the server receives
-* Blueprints
+* [Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8-L12)
   * A way to construct or extend an application, makes sure code is cleaner, and that main.py doesn't get cluttered
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
