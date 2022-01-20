@@ -1,5 +1,7 @@
-1. Binary/Hexadecimal !
-1. Bit 
+1. Binary/Hexadecimal ! <br>
+Binary is a number system that can represent any number with two digits (0 and 1). Each position in the binary number is two times more than the previous position. Hexadecimal is a number system that can represent any number with 0-9 digits and the letters A-F. After 9 is used the digit in the next position would be A.
+1. Bit <br>
+A bit is a unit of information for the computer which is usually portrayed as 0 or 1.
 1. Nibble
 1. Byte
 1. Data !
