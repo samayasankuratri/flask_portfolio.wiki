@@ -38,7 +38,7 @@
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
-* OOP, Class, Attribute, Method, Object 
+* [OOP](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/palindrome.py#L4-L16), Class, Attribute, Method, Object 
   * OOP or object-oriented programming is a computer programming model that focuses mostly on objects and classes
   * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type ```<div class="container" id="todo-list">```
   * Attributes are a characteristic, they are essentially data stored in a class that represent the state of the class
