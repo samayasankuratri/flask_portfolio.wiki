@@ -19,6 +19,16 @@
 | Dependencies| Text        | And more      |
 | Import      | Text        | And more      |
 | Web API     | Text        | And more      |
+| REST        | Text        | And more      |
+| FETCH       | Text        | And more      |
+| Async       | Text        | And more      |
+| Request     | Text        | And more      |
+| Response    | Text        | And more      |
+| Blueprints  | Text        | And more      |
+| Code Sequence | Text        | And more      |
+| Web API     | Text        | And more      |
+| Web API     | Text        | And more      |
+| Web API     | Text        | And more      |
 | Web API     | Text        | And more      |
 | Web API     | Text        | And more      |
 | Web API     | Text        | And more      |
