@@ -22,22 +22,18 @@
 | REST        |  -           | It is an API which uses HTTP requests to use and access data. A RESTful API interacts with other RESTful services.|
 | FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| It is an API which makes HTTP requests to servers.|
 | Async       | -           | And more      |
-| Request     | ```response = requests.request("GET", url, headers=headers)``` |The computer requests the data |
-| Response    | ```response = requests.request("GET", url, headers=headers)```| The computer responds to the request |
+| Request     | ```response = requests.request("GET", url, headers=headers)``` | And more      |
+| Response    | ```response = requests.request("GET", url, headers=headers)```| And more|
 | Blueprints  |[Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)| And more|
 | MVC         | -           | MVC stands for Model - View - Controller. It is a pattern that is used to develop new interfaces. Model = data. View = user interface. Controller = process handling input. It provides the fundamental pieces needed for designing a program.|
 | Code Sequence | -         | Specific steps carried out in order.      |
 | Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| Functions are the relationship between a defined value and a variable. Functions have both inputs and outputs as well as parameters which are like guidelines for the function. A procedure is a set of instructions which tells the computer how to run the program. |
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
 | OOP         | -           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
-| Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating an object, it is needed before an object can be created. It defines the methods and variables in a particular object.  
-Example: If you want to use a person in your program, a class called "person" would describe the person and what it would do.     |
-| Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| In OOP, an attribute is data representing the different properties/characteristics of an object and is stored inside the class or object. 
-Example: The name of the person object or its age would be considered the attributes.      |
-| Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class. 
-Example: The person should also be able to perform something such as walking or jumping, this would be considered the method of the person.      |
-| Object      | !           | In OOP the basic units are objects. An object is a self-contained component consisting of methods and attributes. 
-Example: To actually use a person in your program and implement your class "person", you need to create an object of the type "person"     |
+| Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating an object, it is needed before an object can be created. It defines the methods and variables in a particular object.       Example: If you want to use a person in your program, a class called "person" would describe the person and what it would do.     |
+| Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| In OOP, an attribute is data representing the different properties/characteristics of an object and is stored inside the class or object.       Example: The name of the person object or its age would be considered the attributes.      |
+| Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class.       Example: The person should also be able to perform something such as walking or jumping, this would be considered the method of the person.      |
+| Object      | !           | In OOP the basic units are objects. An object is a self-contained component consisting of methods and attributes.       Example: To actually use a person in your program and implement your class "person", you need to create an object of the type "person"     |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| CRUD is an acronym that stands for create, read, update, and delete. These are the four most basic operations necessary to implement a database system. They are also necessary for interacting with databases.   |
 | Sort        | -           | the process of organizing data in a particular order that makes it easier to find information.      |
 | Search-Linear/Binary | -  | Linear search finds an element in a list by searching for the element consecutively through the list until it is found. A binary search finds the middle element in the list and then another middle element in the half of the list coming before or after the initial middle element. The search does this until a middle element is matched with the searched element.       |
