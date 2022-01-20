@@ -36,4 +36,4 @@
 | Object      | !           | In OOP, an object is an abstract data type created by a developer. Each object is an instance of a particular class with the class's own methods and data variables.      |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| CRUD is an acronym that stands for create, read, update, and delete. These are the four most basic operations necessary to implement a database system. They are also necessary for interacting with databases.   |
 | Sort        | -           | the process of organizing data in a particular order that makes it easier to find information.      |
-| Search-Linear/Binary | -  | And more      |
+| Search-Linear/Binary | -  | Linear search finds an element in a list by searching for the element consecutively through the list until it is found. A binary search finds the middle element in the list and then another middle element in the half of the list coming before or after the initial middle element. The search does this until a middle element is matched with the searched element.       |
