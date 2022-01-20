@@ -44,6 +44,10 @@
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
+  * Sequence - the computer runs the code in order, from the top to the bottom, one line at a time
+  * Procedure - a group of programming instructions that has a purpose (Procedure in JavaScript - function; Procedure in Python - def)
+  * Procedural Abstraction - allows procedure to be used without needing to know the details of how it works (the name tells you what the procedure does and you can just use it by naming the procedure) 
+
 * [OOP](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/palindrome.py#L4-L16), Class, Attribute, Method, Object 
   * OOP or object-oriented programming is a computer programming model that focuses mostly on objects and classes
   * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type ```<div class="container" id="todo-list">```
