@@ -54,3 +54,9 @@
   * Create, Read, Update, Delete
   * Major operations of a database, and essential to the creation of a successful one
 * Sort, Search-Linear/Binary
+  * Sort - rearrange/organize items/data into a certain order (easier to read, more efficient, easier to implement search algorithm)
+  * Linear Search (or sequential search) - searching one by one (sequentially) until you find the item (not as efficient as binary search)
+  * Binary Search - split the whole sorted list of items into two halves/from the middle, you can check if it matches and if it doesn't, then whether the item is before or after this middle item, then you can eliminate half of the items and repeat the process until you find the item.
+
+
+  
