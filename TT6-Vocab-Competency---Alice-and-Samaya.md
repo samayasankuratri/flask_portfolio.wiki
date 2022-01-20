@@ -12,7 +12,7 @@
 | Parallel/Distributed computing|- | Parallel computing is where several processers preform tasks at the same time. Distributed computing is where the tasks are distributed between the processers to reach the same goal.|
 | Protocol    | -           | Protocol is a set of rules for communicating data between devices.|
 | TCP/IP      | -           | This stands for Transmission Control Protocol/Internet Protocol. This allows computers to communicate over long distance networks. The TCP part is for checking that the data has been transmitted and the IP part is the moving of the data. |
-| HTTP        | -           | And more      |
+| HTTP        | -           | This stands for Hypertext Transfer Protocol. It is used to transfer data over the internet. It defines the commands used for transmitting data for webpages.|
 | GET         |```response = requests.request("GET", url, headers=headers)```| And more      |
 | POST        | !           | And more      |
 | Library     | !           | And more      |
