@@ -38,9 +38,9 @@
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
-* OOP, Class, Attribute, Method, Object ```<div class="container" id="todo-list">```
+* OOP, Class, Attribute, Method, Object 
   * OOP or object-oriented programming is a computer programming model that focuses mostly on objects and classes
-  * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type
+  * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type ```<div class="container" id="todo-list">```
   * Attributes are a characteristic, they are essentially data stored in a class that represent the state of the class
   * Methods are programmed procedures that are part of a class and in all the class' objects, can be re-used multiple times
   * Objects are units of code, they are made into a class and usually defined to be shared and used (to do whatever they're defined to do)
