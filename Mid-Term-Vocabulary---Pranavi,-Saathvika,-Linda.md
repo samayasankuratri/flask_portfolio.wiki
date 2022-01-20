@@ -43,6 +43,7 @@
   * A way to construct or extend an application, makes sure code is cleaner, and that main.py doesn't get cluttered
   * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
+  * The “model, view, control” design pattern which is used to describe the relationship between user interfaces and databases
 * Code Sequence, [Procedures/Functions](https://github.com/samayass/flask_portfolio/commit/b3366dbb9d8228090746ac992f8b7d90695f255b#:~:text=code%20from%20Shreya-,function%20changeImage()%20%7B,%7D,-//Random%20Motivational%20Quote), Procedural Abstraction
   * Sequence - the computer runs the code in order, from the top to the bottom, one line at a time
   * Procedure - a group of programming instructions that has a purpose (Procedure in JavaScript - function; Procedure in Python - def)
