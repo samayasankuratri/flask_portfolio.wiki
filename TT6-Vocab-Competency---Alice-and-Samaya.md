@@ -13,7 +13,7 @@
 | Protocol    | -           | Protocol is a set of rules for communicating data between devices.|
 | TCP/IP      | -           | This stands for Transmission Control Protocol/Internet Protocol. This allows computers to communicate over long distance networks. The TCP part is for checking that the data has been transmitted and the IP part is the moving of the data. |
 | HTTP        | -           | This stands for Hypertext Transfer Protocol. It is used to transfer data over the internet. It defines the commands used for transmitting data for webpages.|
-| GET         |```response = requests.request("GET", url, headers=headers)```| Recieves and requests data from a server.|
+| GET         |```"method": "GET",```| Recieves and requests data from a server.|
 | POST        | !           | Sends data over to the server. |
 | Library     | !           | A library is parts of a program that are stored to do a common or specified thing that assist the programmer when they are building code.|
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
