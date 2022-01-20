@@ -5,9 +5,9 @@
 | Nibble      | Text        | 1 Nibble is equal to 4 bits.|
 | Byte        | Text        | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
 | Data        | Text        | Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
-| Data Abstraction| Text        | And more      |
+| Data Abstraction| ```<button id="flip" type="button" value="Flip" onclick="flash()">```| And more      |
 | Lossless/Lossy Compression| Text        | And more      |
-| Metadata    | Text        | And more      |
+| Metadata    |```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```| And more      |
 | Computer Network| Text        | And more      |
 | Parallel/Distributed computing| Text        | And more      |
 | Protocol    | Text        | And more      |
@@ -16,14 +16,14 @@
 | GET         | Text        | And more      |
 | POST        | Text        | And more      |
 | Library     | Text        | And more      |
-| Dependencies| Text        | And more      |
+| Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more      |
 | Import      | Text        | And more      |
 | Web API     | Text        | And more      |
 | REST        | Text        | And more      |
 | FETCH       | Text        | And more      |
 | Async       | Text        | And more      |
 | Request     | Text        | And more      |
-| Response    | Text        | And more      |
+| Response    | ```response = requests.request("GET", url, headers=headers)```| And more      |
 | Blueprints  | Text        | And more      |
 | Code Sequence | Text        | And more      |
 | Procedures/Functions| Text        | And more      |
