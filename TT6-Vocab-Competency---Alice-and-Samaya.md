@@ -15,7 +15,7 @@
 | HTTP        | -           | This stands for Hypertext Transfer Protocol. It is used to transfer data over the internet. It defines the commands used for transmitting data for webpages.|
 | GET         |```"method": "GET",```| Recieves and requests data from a server.|
 | POST        |```@app.route('/search/term/', methods=["POST"])```| Sends data over to the server. |
-| Library     | !           | A library is parts of a program that are stored to do a common or specified thing that assist the programmer when they are building code.|
+| Library     | ```import requests```           | A library is parts of a program that are stored to do a common or specified thing that assist the programmer when they are building code.|
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
 | Import      |[Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)| Import is a command which is used for importing parts of files, settings and plug-ins.|
 | Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| API stands for Application Program Interface. It is commands, functions and protocols used to create code which will interact with other systems.|
@@ -29,7 +29,7 @@
 | Code Sequence | !         | And more      |
 | Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| Functions are the relationship between a defined value and a variable. Functions have both inputs and outputs as well as parameters which are like guidelines for the function. A procedure is a set of instructions which tells the computer how to run the program. |
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
-| OOP         | !           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
+| OOP         | -           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
 | Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating objects. It defines the methods and variables in a particular kind of object      |
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| In OOP, an attribute is a piece of data stored inside a class that represent the different properties of the class.     |
 | Method      | !           | In OOP, a method is a function that is part of a class and included in any object of that class.       |
