@@ -10,7 +10,7 @@
 | Metadata    |```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```|Data that gives information about more data.|
 | Computer Network| Text        | And more      |
 | Parallel/Distributed computing|- | Parallel computing is where several processers preform tasks at the same time. Distributed computing is where the tasks are distributed between the processers to reach the same goal.|
-| Protocol    | -           | And more      |
+| Protocol    | -           | Protocol is a set of rules for communicating data between devices.|
 | TCP/IP      | -           | And more      |
 | HTTP        | -           | And more      |
 | GET         |```response = requests.request("GET", url, headers=headers)```| And more      |
