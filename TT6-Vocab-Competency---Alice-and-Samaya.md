@@ -11,7 +11,7 @@
 | Computer Network| ![pic](https://media.proprofs.com/images/QM/user_images/2503852/New%20Project%20(33)(183).jpg) |Connected devices that exchange data with each other.|
 | Parallel/Distributed computing|![pic](https://www.codeproject.com/KB/WCF/WCFParallelProcessing/003_Distributed_and_Parallel_processing_using_WCF.gif) | Parallel computing is where several processers preform tasks at the same time. Distributed computing is where the tasks are distributed between the processers to reach the same goal.|
 | Protocol    | - | Protocol is a set of rules for communicating data between devices.|
-| TCP/IP      || This stands for Transmission Control Protocol/Internet Protocol. This allows computers to communicate over long distance networks. The TCP part is for checking that the data has been transmitted and the IP part is the moving of the data. |
+| TCP/IP      |![pic](https://cdn.educba.com/academy/wp-content/uploads/2019/07/TCPIP-Model.jpg)| This stands for Transmission Control Protocol/Internet Protocol. This allows computers to communicate over long distance networks. The TCP part is for checking that the data has been transmitted and the IP part is the moving of the data. |
 | HTTP        | ![pic](http://ntci.on.ca/compsci/hef/ics2/period6/litnery/DataServer.png) | This stands for Hypertext Transfer Protocol. It is used to transfer data over the internet. It defines the commands used for transmitting data for webpages.|
 | GET         |```"method": "GET",```| Recieves and requests data from a server.|
 | POST        |```@app.route('/search/term/', methods=["POST"])```| Sends data over to the server. |
