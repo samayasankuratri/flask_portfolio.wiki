@@ -18,7 +18,7 @@
 | Library     | !           | A library is parts of a program that are stored to do a common or specified thing that assist the programmer when they are building code.|
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
 | Import      |[Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)| Import is a command which is used for importing parts of files, settings and plug-ins.|
-| Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| And more|
+| Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| API stands for Application Program Interface. It is commands, functions and protocols used to create code which will interact with other systems.|
 | REST        |             | And more      |
 | FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| And more|
 | Async       | !           | And more      |
