@@ -1,26 +1,27 @@
-| Term        | Evidence    | Definition    |
+| Term        | Examples    | Definition    |
 | :---        |    :----:   |          ---: |
 | Binary/Hexadecimal| Title       | Here's this   |
 | Bit         | Text        | And more      |
-| Bit         | Text        | And more      |
-| Bit         | Text        | And more      |
-| Bit         | Text        | And more      |
-| Bit         | Text        | And more      |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+| Nibble      | Text        | And more      |
+| Byte        | Text        | And more      |
+| Data        | Text        | And more      |
+| Data Abstraction| Text        | And more      |
+| Lossless/Lossy Compression| Text        | And more      |
+| Metadata    | Text        | And more      |
+| Computer Network| Text        | And more      |
+| Parallel/Distributed computing| Text        | And more      |
+| Protocol    | Text        | And more      |
+| TCP/IP      | Text        | And more      |
+| HTTP        | Text        | And more      |
+| GET         | Text        | And more      |
+| POST        | Text        | And more      |
+| Library     | Text        | And more      |
+| Dependencies| Text        | And more      |
+| Import      | Text        | And more      |
+| Web API     | Text        | And more      |
+| Web API     | Text        | And more      |
+| Web API     | Text        | And more      |
+| Web API     | Text        | And more      |
 
 
 1. Binary/Hexadecimal ! <br>
