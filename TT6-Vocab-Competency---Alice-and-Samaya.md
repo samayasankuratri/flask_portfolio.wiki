@@ -6,7 +6,7 @@
 | Byte        | refer to example image for Bit | 1 Byte is equal to 8 bits. A Byte can represent various things such as a string or a number.|
 | Data        |```x=10```| Data is information which is stored in a computer. Data is communicated or interpreted by a computer.|
 | Data Abstraction| ```background: var(--clr-switch);```|Simplified version of data and only providing the necessary details. The logical properties of the data is separated from the representation of the data.|
-| Lossless/Lossy Compression| - |Lossy compression is making the files more compressed by discarding data that is considered not noticeable. Lossless compression is valuing the quality of the data rather than the size, and the data is kept identical when compressed.|
+| Lossless/Lossy Compression| ![pic](https://vivadifferences.com/wp-content/uploads/2021/05/images-1.png) |Lossy compression is making the files more compressed by discarding data that is considered not noticeable. Lossless compression is valuing the quality of the data rather than the size, and the data is kept identical when compressed.|
 | Metadata    |```<img src="/static/assets/alicewithmask.jpg" style="height: 300px; width: 300px;"/>```|Data that gives information about more data.|
 | Computer Network| - |Connected devices that exchange data with each other.|
 | Parallel/Distributed computing|- | Parallel computing is where several processers preform tasks at the same time. Distributed computing is where the tasks are distributed between the processers to reach the same goal.|
