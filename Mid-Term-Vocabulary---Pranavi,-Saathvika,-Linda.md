@@ -30,8 +30,7 @@
   * Web API (application programming interface) is an interface with functions that allow programmers to have specific features/data
   * REST (representational state transfer) API conforms to the constraints of REST style and allows for interaction with RESTful web services
   * FETCH API simply is a fetching resources interface that accesses/manipulates resources asynchronously across a network
-  * Async API is a application programming interface that returns data for requests at a later time, it executes along with the program and when the call 
-  * returns, a “callback” function is executed
+  * Async API is a application programming interface that returns data for requests at a later time, it executes along with the program and when the call returns, a “callback” function is executed
   * API request is when an API provides a structured path for the application to gain the capabilities of another application
   * API response is the response to the request that is sent, a message the server receives
 * Blueprints
@@ -44,6 +43,7 @@
   * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type
   * Attributes are a characteristic, they are essentially data stored in a class that represent the state of the class
   * Methods are programmed procedures that are part of a class and in all the class' objects, can be re-used multiple times
+  * Objects are units of code, they are made into a class and usually defined to be shared and used (to do whatever they're defined to do)
 * CRUD
   * Create, Read, Update, Delete
   * Major operations of a database, and essential to the creation of a successful one
