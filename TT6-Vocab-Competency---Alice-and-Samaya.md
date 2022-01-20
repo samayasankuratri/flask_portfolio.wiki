@@ -14,7 +14,7 @@
 | TCP/IP      | -           | This stands for Transmission Control Protocol/Internet Protocol. This allows computers to communicate over long distance networks. The TCP part is for checking that the data has been transmitted and the IP part is the moving of the data. |
 | HTTP        | -           | This stands for Hypertext Transfer Protocol. It is used to transfer data over the internet. It defines the commands used for transmitting data for webpages.|
 | GET         |```"method": "GET",```| Recieves and requests data from a server.|
-| POST        | !           | Sends data over to the server. |
+| POST        |```@app.route('/search/term/', methods=["POST"])```| Sends data over to the server. |
 | Library     | !           | A library is parts of a program that are stored to do a common or specified thing that assist the programmer when they are building code.|
 | Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
 | Import      |[Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)| Import is a command which is used for importing parts of files, settings and plug-ins.|
