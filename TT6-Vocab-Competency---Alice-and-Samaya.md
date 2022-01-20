@@ -30,9 +30,9 @@
 | Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| And more      |
 | Procedural Abstraction|[Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)| And more      |
 | OOP         | !           | OOP programming stands for object-oriented programming. It is programming that organizes software design around objects rather than logic and functions.     |
-| Class       |```<div class="maincontainer">```| And more      |
+| Class       |```<div class="maincontainer">```| In OOP, a class is a blue print for creating objects. It defines the methods and variables in a particular kind of object      |
 | Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
-| Method      | !           | And more      |
+| Method      | !           | In OOP, a method is a function that is defined as part of a class and included in any object of that class.       |
 | Object      | !           | And more      |
 | CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
 | Sort        | -           | And more      |
