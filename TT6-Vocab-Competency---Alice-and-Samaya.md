@@ -16,23 +16,23 @@
 | GET         | Text        | And more      |
 | POST        | Text        | And more      |
 | Library     | Text        | And more      |
-| Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more      |
-| Import      | Text        | And more      |
-| Web API     | Text        | And more      |
+| Dependencies|[Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)| And more|
+| Import      |[Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)| And more|
+| Web API     |[Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)| And more|
 | REST        | Text        | And more      |
-| FETCH       | Text        | And more      |
+| FETCH       |[FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)| And more|
 | Async       | Text        | And more      |
 | Request     | Text        | And more      |
-| Response    | ```response = requests.request("GET", url, headers=headers)```| And more      |
+| Response    | ```response = requests.request("GET", url, headers=headers)```| And more|
 | Blueprints  | Text        | And more      |
 | Code Sequence | Text        | And more      |
-| Procedures/Functions| Text        | And more      |
+| Procedures/Functions|[Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)| And more      |
 | OOP         | Text        | And more      |
-| Class       | Text        | And more      |
-| Attribute   | Text        | And more      |
+| Class       |```<div class="maincontainer">```| And more      |
+| Attribute   |```<img src="/static/img/samaya_with_mask.jpg"/>```| And more      |
 | Method      | Text        | And more      |
 | Object      | Text        | And more      |
-| CRUD        | Text        | And more      |
+| CRUD        |[CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)| And more|
 | Sort        | Text        | And more      |
 | Search-Linear/Binary | Text        | And more      |
 
@@ -51,11 +51,7 @@ Data Abstraction is
 ```response = requests.request("GET", url, headers=headers)```
 1. POST !
 1. Library !
-1. [Dependencies](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/index.html#L239-L245)
-1. [Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L2-L6)
-1. [Web API](https://github.com/samayass/flask_portfolio/blob/420c647175f1b807baaf1fa335168839cd3d6a53/main.py#L20-L36)
 1. REST !
-1. [FETCH](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/samaya.html#L225)
 1. Async 
 1. Request !
 ```response = requests.request("GET", url, headers=headers)```
@@ -63,15 +59,5 @@ Data Abstraction is
 1. [Blueprints](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/crud/app_crud.py#L8)
 1. MVC
 1. Code Sequence !
-1. [Procedures/Functions](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/index.html#L237-L246)
 1. [Procedural Abstraction](https://github.com/samayass/flask_portfolio/blob/db0a54777f419dee2bddd8d7471906cbbc895771/templates/notepad.html#L38-L43)
 1. OOP !
-1. Class 
-```<div class="maincontainer">```
-1. Attribute
-```<img src="/static/img/samaya_with_mask.jpg"/>```
-1. Method !
-1. Object !
-1. [CRUD](https://github.com/samayass/flask_portfolio/blob/main/crud/app_crud.py)
-1. Sort 
-1. Search-Linear/Binary
