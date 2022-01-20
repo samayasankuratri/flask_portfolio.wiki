@@ -20,25 +20,20 @@
   * Transmission Control Protocol (TCP) 
   * Internet Protocol (IP)
   * Hypertext Transfer Protocol (HTTP) is a member of the TCP/IP family
+  * GET : requests the data from a specified resource
+  * POST : submits process data to a specified resource
 * Library, Dependencies, Import
   * A library is a resource that contains a collection of prewritten code or documentation that helps users with tasks
   * Dependencies (aka coupling) is when an object can use the function of another object
   * Import allows one to use data from another application by transferring the data to another one. 
 * Web API, REST, FETCH, Async, Request, Response
-  * Web API (application programming interface) is an interface with functions that allow programmers to have specific features/data
-  * REST (representational state transfer) API conforms to the constraints of REST style and allows for interaction with RESTful web services
-  * FETCH API simply is a fetching resources interface that accesses/manipulates resources asynchronously across a network
-  * Async API is a application programming interface that returns data for requests at a later time, it executes along with the program and when the call returns, a “callback” function is executed
-  * API request is when an API provides a structured path for the application to gain the capabilities of another application
-  * API response is the response to the request that is sent, a message the server receives 
 * Blueprints
+  * A way to construct or extend an application, makes sure code is cleaner, and that main.py doesn't get cluttered
+  * Good for organizing larger projects and adding prefixes and subdomains to urls
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 * OOP, Class, Attribute, Method, Object
-  * OOP or object-oriented programming is a computer programming model that focuses mostly on objects and classes
-  * Class is a template that helps create objects, define variables, and defines methods for all the objects in a type
-  * Attributes are a characteristic, they are essentially data stored in a class that represent the state of the class
-  * Methods are programmed procedures that are part of a class and in all the class' objects, can be re-used multiple times
-  * Objects are units of code, they are made into a class and usually defined to be shared and used (to do whatever they're defined to do)
 * CRUD
+  * Create, Read, Update, Delete
+  * Major operations of a database, and essential to the creation of a successful one
 * Sort, Search-Linear/Binary
