@@ -22,7 +22,7 @@
   * Hypertext Transfer Protocol (HTTP) is a member of the TCP/IP family
   * GET : requests the data from a specified resource
   * POST : submits process data to a specified resource
-* Library, Dependencies, Import
+* Library, Dependencies, [Import](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/main.py#L1-L6)
   * A library is a resource that contains a collection of prewritten code or documentation that helps users with tasks
   * Dependencies (aka coupling) is when an object can use the function of another object
   * Import allows one to use data from another application by transferring the data to another one. 
