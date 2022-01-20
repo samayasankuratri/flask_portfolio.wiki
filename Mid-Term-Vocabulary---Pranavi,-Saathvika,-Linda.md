@@ -50,7 +50,7 @@
   * Attributes are a characteristic, they are essentially data stored in a class that represent the state of the class ```<img src="/static/assets/SAwithmask.jpg"/>```
   * Methods are programmed procedures that are part of a class and in all the class' objects, can be re-used multiple times
   * Objects are units of code, they are made into a class and usually defined to be shared and used (to do whatever they're defined to do)
-* CRUD
+* [CRUD](https://github.com/samayass/flask_portfolio/blob/main/templates/crudtable.html)
   * Create, Read, Update, Delete
   * Major operations of a database, and essential to the creation of a successful one
 * Sort, Search-Linear/Binary
