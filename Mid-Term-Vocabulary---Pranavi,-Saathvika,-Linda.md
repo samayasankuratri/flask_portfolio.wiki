@@ -15,6 +15,7 @@
 * Lossless/Lossy Compression
   * Lossless Compression allows the original data to be perfectly reconstructed from the compressed data
   * In Lossy Compression the size of the compressed data is reduced by eliminating unnecessary info from the original data
+  * ![pic](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
 * Metadata
   * Data that provides basic information about other data
 * Computer Network, Parallel/Distributed computing
