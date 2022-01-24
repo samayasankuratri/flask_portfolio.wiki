@@ -18,6 +18,7 @@
   * ![pic](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
 * Metadata
   * Data that provides basic information about other data
+  * ![pic](https://www.claravine.com/wp-content/uploads/2020/12/what-is-content-metadata_v2-1024x577.jpg)
 * Computer Network, Parallel/Distributed computing
   * Computer network is when multiple computers share resources (provided by network nodes)
   * Parallel computing process tasks in a single computer using multiple processors 
