@@ -21,6 +21,7 @@
   * Computer network is when multiple computers share resources (provided by network nodes)
   * Parallel computing process tasks in a single computer using multiple processors 
   * Distributed computing links multiple servers in a network in order to share data/coordinate processing power
+  * ![pic](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 * Protocol, TCP/IP, HTTP, [GET](https://github.com/samayass/flask_portfolio/blob/403e7dd4e39b8fee75f6f3aadb61474bc8a35ce4/templates/pranavi.html#L70-L81), [POST](https://github.com/samayass/flask_portfolio/blob/main/templates/search.html#:~:text=%7D%3B-,//%20fetch%20call%20with%20header%20options,%7D)
   * TCP/IP are communication protocols used to connect computer systems in a network
   * Transmission Control Protocol (TCP) 
