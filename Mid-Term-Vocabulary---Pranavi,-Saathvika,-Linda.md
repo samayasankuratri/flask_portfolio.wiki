@@ -64,3 +64,4 @@
     * (unsorted) 3 1 4 2 --> 1 2 3 4 (sorted)
   * Linear Search (or sequential search) - searching one by one (sequentially) until you find the item (not as efficient as binary search)
   * Binary Search - split the whole sorted list of items into two halves/from the middle, you can check if it matches and if it doesn't, then whether the item is before or after this middle item, then you can eliminate half of the items and repeat the process until you find the item.
+  * ![pic](https://camo.githubusercontent.com/35ff5bac08a8c9a7726c60b66c8bfcfd843fc325d3fd96df2211c6c21ef873b8/68747470733a2f2f69322e77702e636f6d2f616c676f726974686d732e7475746f7269616c686f72697a6f6e2e636f6d2f66696c65732f323031392f30382f4c696e6561722d5365617263682d56532d42696e6172792d5365617263682e706e673f726573697a653d3534382532433436322673736c3d31)
