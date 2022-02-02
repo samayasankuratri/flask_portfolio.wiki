@@ -23,6 +23,9 @@ Every member should create branches and use pull requests to avoid code overwrit
 At the bottom right corner of InteliJ, click on the "main" button. After that, click "+ New Branch" and name it by your name or the feature's name.
 
 
+***
+
+
 ## About Pull Request
 When you're finished with the changes, create a pull request, also known as a PR.
 
