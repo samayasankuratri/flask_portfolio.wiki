@@ -1,4 +1,5 @@
-Every member should create branches and use pull requests when contributing to avoid code overwrite. There are two ways of creating branches. You can create branches in GitHub and InteliJ and name it by your name. Then you will work on the branch that you created, and once you are done with whatever things/features, you can go to GitHub and click on you branch under "Pull requests" and push it. GitHub admin will be the one who merge pull requests.
+Every member should create branches and use pull requests to avoid code overwrite when contributing. There are two ways of creating branches. You can create branches in GitHub or in InteliJ. You will have to make changes on the branch that you created, and once you are done with whatever things/features that you are working on, you can go to GitHub and click on you branch under "Pull requests" and push it. GitHub admin will be the one who merge pull requests.
+
 "About Branches" - how to create branches in Github and InteliJ
 "About Pull Requests" - how to create and merge a pull requests
 
