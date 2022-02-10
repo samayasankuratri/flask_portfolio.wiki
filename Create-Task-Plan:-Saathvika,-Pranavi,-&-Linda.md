@@ -1,11 +1,14 @@
 Create Task
+
 Task Overview:
 * Final code: Needs to be a pdf, and must include comments
 * One video section: Not much explanation necessary, Purpose and function of code, No talking
 * 4 written code: Data abstraction, Managing complexity, Procedural abstraction, Algorithm implementation
+
 Written Responses:
 * 15 questions about the function in code, and the video that you made
 * All related to the create task project, 4 parts: Describe program, functionality, and input/output (3 qs), Show understanding of list/collection types (5 qs), Show self-made developed procedure, must include sequencing, selection, iteration, and things learned (4qs), Explanation of self-developed procedure (6 qs) **Note: 750 word limit for each section should take 50-100 words**
+
 Ideas:
 * Solves problem
 * Enables innovation
