@@ -1,4 +1,4 @@
-Create Task Idea: Quizzes to add to the Break Time portion of our website
+Create Task Idea: Quizzes that can be implemented into the Break Time portion of our website, similar to BuzzFeed quizzes (our idea is "what greek god are you?")
 
 Task Overview:
 * Final code: Needs to be a pdf, and must include comments
@@ -17,3 +17,5 @@ Ideas:
 * Complex games
 * Past projects: Job finder, Music editor
 
+Data Abstraction: 
+* 
