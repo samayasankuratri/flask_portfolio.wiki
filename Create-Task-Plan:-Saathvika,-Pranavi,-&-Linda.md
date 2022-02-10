@@ -18,4 +18,4 @@ Ideas:
 * Past projects: Job finder, Music editor
 
 Data Abstraction: 
-* 
+* Data Abstraction is the reduction of a particular body of data to a simplified representation of the whole. It essentially allows the programmer to reduce the amount of code they have to write by l
