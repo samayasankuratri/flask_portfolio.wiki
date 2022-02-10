@@ -1,6 +1,6 @@
      Goal was to implement these different types of code into our technicals to ensure they blend into our website, but are still able to be shown for the Create Task. There are 4 different written types of code: Data Abstraction, Managing Complexity, Procedural Abstraction, and Algorithm Implementation.  
 
-Ideas: hangman game, wordle, tic-tac-toe
+Ideas: hangman game, wordle, tic-tac-toe, complex games
 
 Data Abstraction Idea: 
 * can be implemented into any of the technicals
