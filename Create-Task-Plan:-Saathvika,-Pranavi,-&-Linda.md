@@ -18,4 +18,5 @@ Ideas:
 * Past projects: Job finder, Music editor
 
 Data Abstraction: 
-* Data Abstraction is the reduction of a particular body of data to a simplified representation of the whole. It essentially allows the programmer to reduce the amount of code they have to write by l
+* Data Abstraction is the reduction of a particular body of data to a simplified representation of the whole. It essentially allows the programmer to reduce the amount of code they have to write by simplifying the entirety of it. Data Abstraction usually hides details of a program in order to make it easier to develop and maintain a program.
+* [Example of Data Abstraction](https://github.com/samayass/flask_portfolio/commit/b3366dbb9d8228090746ac992f8b7d90695f255b#:~:text=let%20time%20%3D%20new,sec%20%3D%20time.getSeconds()%3B)
