@@ -25,3 +25,14 @@ Data Abstraction:
 Procedural Abstraction
 * Procedural Abstraction allows procedure to be used without needing to know the details of how it works (the name tells you what the procedure does)
 * We will most likely to make a procedure/function that calculate the total points that the user get from the answer choices, and we can name this procedure as "calculate_total" and we can call the procedure by the name which also helps manage the complexity and reduce redundancy in code.
+
+Managing complexity
+* The code will be strictly organized.
+* All javascript functions will be in a specific .js file and the code within will be organized and called multiple times.
+* The Html will be neatly designed and formatted, as will the main.py.
+* Each procedure that is run in the code will be coded completely separate and not tangled up in other processes.
+
+Algorithm implementation
+* There will be an algorithm that tallies up the users’ answers to the quiz and determines which god their personality is the most like.
+* A numerical value will be assigned to each of the options, and different ranges of ending point values will correspond to different Greek gods.
+* Either a python or javascript function.
