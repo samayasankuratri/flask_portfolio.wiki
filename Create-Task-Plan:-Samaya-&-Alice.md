@@ -14,6 +14,8 @@ Word Guess - user has 6 chances to guess a 5 letter word. user guesses different
 |  Procedural Abstraction  |  A function to check if the word guessed is correct will be called in multiple places.   |  A function to check if the word guessed is correct will be called in multiple places.    |
 | Algorithm Implementation|  Includes sequencing, selection and iteration. The algorithm should be student developed, and it should be descriptive and self-explanatory.  |algorithm well select each letter in the list/word, iteration will check that each letter matches the real word for every element in list, sequencing will allow for algorithm to return if letter matches or not      |
 
+[Code Commit 1](https://github.com/samayass/flask_portfolio/commit/17adccebde779badb2b6f5340382d161f4b29e64) <br>
+[Code Commit 2](https://github.com/samayass/flask_portfolio/commit/5b4a49a7b980d15017302dae55bbafe49d7c9abc)
 
 
 
