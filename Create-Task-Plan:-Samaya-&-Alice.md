@@ -22,7 +22,8 @@ Word Guess - user has 6 chances to guess a 5 letter word. user guesses different
 ![word guess wireframe](https://github.com/samayass/flask_portfolio/blob/9d196ce48d3a8683b0230110d5ab68d6dadccfde/githubimages/wordleWF.png)
 
 [Code Commit 1](https://github.com/samayass/flask_portfolio/commit/17adccebde779badb2b6f5340382d161f4b29e64) <br>
-[Code Commit 2](https://github.com/samayass/flask_portfolio/commit/5b4a49a7b980d15017302dae55bbafe49d7c9abc)
+[Code Commit 2](https://github.com/samayass/flask_portfolio/commit/5b4a49a7b980d15017302dae55bbafe49d7c9abc) <br>
+[Code Commit 3](https://github.com/samayass/flask_portfolio/commit/1b3d2a5e7c42bb73bdaaf1deafab5e6854887e19)
 
 
 
