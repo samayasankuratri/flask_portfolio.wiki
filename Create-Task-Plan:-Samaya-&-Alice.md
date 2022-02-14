@@ -20,7 +20,7 @@ Word Guess - user has 6 chances to guess a 5 letter word. user guesses different
 | Algorithm Implementation|  Includes sequencing, selection and iteration. The algorithm should be student developed, and it should be descriptive and self-explanatory.  |Algorithm will select each letter in the list/word via linear search (going down the line, increasing indexes from 0), iteration will check that each letter matches the corresponding letter in the actual word for every element in list, sequencing will allow for algorithm to return true or false if letter matches or not, and thus if the word matches or not.     |
 ## Wireframe
 ![word guess wireframe](https://github.com/samayass/flask_portfolio/blob/1ad8fe21dbb7a86c678fa5225d9b40dd2e68c92e/githubimages/wordguessWF.png)
-![https://github.com/samayass/flask_portfolio/blob/1ad8fe21dbb7a86c678fa5225d9b40dd2e68c92e/githubimages/hangowlWF.png](hang-owl wireframe)
+![hang-owl wireframe](https://github.com/samayass/flask_portfolio/blob/1ad8fe21dbb7a86c678fa5225d9b40dd2e68c92e/githubimages/hangowlWF.png)
 
 [Code Commit 1](https://github.com/samayass/flask_portfolio/commit/17adccebde779badb2b6f5340382d161f4b29e64) <br>
 [Code Commit 2](https://github.com/samayass/flask_portfolio/commit/5b4a49a7b980d15017302dae55bbafe49d7c9abc) <br>
