@@ -23,7 +23,7 @@
 |3ci |The first program code segment must be a student-developed procedure that:□ Defines the procedure’s name and return type (if necessary) □ Contains and uses one or more parameters that have an effect on the functionality of the procedure □ Implements an algorithm that includes sequencing, selection, and iteration   |    |
 |3cii |The second program code segment must show where your student-developed procedure is being called in your program.  |    |
 |3ciii |Describes in general what the identified procedure does and how it contributes to the overall functionality of the program  |    |
-|Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.  |    | 
+|3civ |Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.  |    | 
 |3di |Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.  |First Call:<br> Second Call:    |
 |3dii |Describes what condition(s) is being tested by each call to the procedure   |Condition(s) tested by the first call:<br> Condition(s) tested by the second call:    |
 |3diii |Identifies the result of each call  |Result of the first call:<br> Result of the second call:    |
