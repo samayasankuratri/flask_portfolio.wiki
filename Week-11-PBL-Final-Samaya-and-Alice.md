@@ -8,18 +8,22 @@
 |CRUD Async Operation - runtime and understanding of JavaScript and Fetch| | |
 |Individual PBL MVC feature/commits showing algorithms written in JS/Python | | |
 
-## Written responses for Create Task
-| Question| Answer|
-|----     |    ----   |
-|Describes the overall purpose of the program  |    |
-|Describes what functionality of the program is demonstrated in the video |    |
-| Describes the input and output of the program demonstrated in the video  |    |
-|The first program code segment must show how data have been stored in the list.  |    |
-|The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.  |    |
-| Identifies the name of the list being used in this response  |    |
-| Describes what the data contained in the list represent in your program |    |
-| Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list   |    |
-|The first program code segment must be a student-developed procedure that:□ Defines the procedure’s name and return type (if necessary) □ Contains and uses one or more parameters that have an effect on the functionality of the procedure □ Implements an algorithm that includes sequencing, selection, and iteration   |    |
-|The second program code segment must show where your student-developed procedure is being called in your program.  |    |
-|  |    |
-|  |    |
+
+## Written Response Questions for Create Task
+| Number | Question| Answer|
+| ----     |    ----   |    ----     |
+|3ai |Describes the overall purpose of the program  |    |
+|3aii |Describes what functionality of the program is demonstrated in the video |    |
+|3aiii | Describes the input and output of the program demonstrated in the video  |    |
+|3bi |The first program code segment must show how data have been stored in the list.  |    |
+|3bii |The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.  |    |
+|3biii| Identifies the name of the list being used in this response  |    | 
+|3biv | Describes what the data contained in the list represent in your program |    |
+|3bv | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list   |    |
+|3ci |The first program code segment must be a student-developed procedure that:□ Defines the procedure’s name and return type (if necessary) □ Contains and uses one or more parameters that have an effect on the functionality of the procedure □ Implements an algorithm that includes sequencing, selection, and iteration   |    |
+|3cii |The second program code segment must show where your student-developed procedure is being called in your program.  |    |
+|3ciii |Describes in general what the identified procedure does and how it contributes to the overall functionality of the program  |    |
+|Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.  |    | 
+|3di |Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.  |First Call:<br> Second Call:    |
+|3dii |Describes what condition(s) is being tested by each call to the procedure   |Condition(s) tested by the first call:<br> Condition(s) tested by the second call:    |
+|3diii |Identifies the result of each call  |Result of the first call:<br> Result of the second call:    |
