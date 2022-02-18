@@ -1,6 +1,7 @@
+<img width="1114" alt="Screen Shot 2022-02-18 at 9 28 05 AM" src="https://user-images.githubusercontent.com/89223922/154733080-40f34d26-496e-42dd-8344-e2fb03a9ba77.png">
 | Question| My Answer | Explanation|
 | :---:   | :---:     | :---:    |  
-|<img width="780" alt="question" src="https://user-images.githubusercontent.com/89225474/154625652-bf6b9b7b-af6e-405a-a5d3-5f6aaf5caf93.png">|D| The counter is increased by one each time the piece is moved and the piece is only moved 4 times.    |  
+|<img width="957" alt="Screen Shot 2022-02-18 at 9 30 18 AM" src="https://user-images.githubusercontent.com/89223922/154733128-36ed2395-394b-403b-b174-5a2ec2274ba0.png">|A| The counter is increased by one each time the piece is moved and the piece is only moved 4 times.    |  
 |<img width="777" alt="question" src="https://user-images.githubusercontent.com/89225474/154625843-6390c46d-d33b-4765-a9c2-e4b85b4ef955.png">|A| In the iteration of the loop the robot only moves if a space to the left of it is open. There is no open space on the left at the initial position so there is an infinite loop and the robot never moves. |  
 |<img width="742" alt="question" src="https://user-images.githubusercontent.com/89225474/154626187-0e1e9e3c-98b6-41a6-bb0f-38607ae95d59.png">|A| The internet uses non-proprietary communication protocols.    |  
 | <img width="773" alt="question" src="https://user-images.githubusercontent.com/89225474/154626388-abefa242-5cae-4e3d-9fa0-ed5d982dbd05.png">|A|The procedure will run, there will be no error, and it will return a value.|
