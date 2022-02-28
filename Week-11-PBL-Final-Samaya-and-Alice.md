@@ -33,6 +33,7 @@
 * [Wiki/Jekyll page with design ideas and usage](https://github.com/samayass/flask_portfolio/wiki/Create-Task-Plan:-Samaya-&-Alice)
 * [Create Performance Task PBL feature](http://studyowl.tk:8080/test/)
 * [Final committed program code showing algorithms written in JS/Python](https://github.com/samayass/flask_portfolio/blob/main/templates/test.html)
-* [Written responses to all the prompts in the performance task](https://github.com/samayass/flask_portfolio/wiki/Week-11-PBL-Final-Samaya-and-Alice)
-* 1min video that meets CB create task requirements 
-[alice's 1 min video](https://drive.google.com/file/d/1kvA_-VCZurnvyExU38HM8dVdbWspnsNv/view?usp=sharing)
+* Written responses to all the prompts in the performance task
+* 1min video that meets CB create task requirements <br>
+[Alice's 1 min video](https://drive.google.com/file/d/1kvA_-VCZurnvyExU38HM8dVdbWspnsNv/view?usp=sharing) <br>
+[Samaya's one min video](https://www.loom.com/share/e7238a15108f4699ac0733cf30d6df3f)
