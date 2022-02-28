@@ -27,3 +27,11 @@
 |3di |Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.  |First Call:<br> Second Call:    |
 |3dii |Describes what condition(s) is being tested by each call to the procedure   |Condition(s) tested by the first call:<br> Condition(s) tested by the second call:    |
 |3diii |Identifies the result of each call  |Result of the first call:<br> Result of the second call:    |
+
+
+##Pair Evaluation on Create Task Project
+* Wiki/Jekyll page with design ideas and usage
+* Create Performance Task PBL feature
+* Final committed program code showing algorithms written in JS/Python
+* Written responses to all the prompts in the performance task
+* 1min video that meets CB create task requirements 
