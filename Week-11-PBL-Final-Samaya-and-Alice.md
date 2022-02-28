@@ -12,10 +12,10 @@
 ## Written Response Questions for Create Task - Word Guess
 | Number | Question| Answer|
 | ----     |    ----   |    ----     |
-|3ai |Describes the overall purpose of the program  | Our game, Word Guess, a 5 letter guessing game is played for entertainment and will help to stimulate the user's minds so that they can improve their logic and reasoning skills in a fun way. The purpose of the program is to have a single user guess the  chosen word correctly in less than 6 guesses.  |
+|3ai |Describes the overall purpose of the program  | Our game, Word Guess, a 5 letter guessing game is played for entertainment and will help to stimulate the user's minds so that they can improve their logic and reasoning skills in a fun way. The purpose of the program is to have a single user guess the chosen word correctly in less than 6 guesses.  |
 |3aii |Describes what functionality of the program is demonstrated in the video |    |
-|3aiii | Describes the input and output of the program demonstrated in the video  |The user is able to input a 5 letter word into the grid to see if it will match with the chosen word. The output is when the tiles     |
-|3bi |The first program code segment must show how data have been stored in the list.  |    |
+|3aiii | Describes the input and output of the program demonstrated in the video  |In the video 5 letter word inputs are given by a single player into one of the six rows to see if it will match with the chosen word. The output depends on what letters the user inputs, if the word inputted is not valid the program will output the message saying "word is not in list". If the word is valid the program will output different colors for different tiles. If the player guesses the correct word in six tries all the tiles will turn green, and if the user does not guess the word in six tries the word will be displayed on the screen. |
+|3bi |The first program code segment must show how data have been stored in the list.  |``var wordList = ["cigar", "rebut", "sissy", "humph", "awake", "blush", "focal", "evade", "naval", "serve",...]``|
 |3bii |The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.  |    |
 |3biii| Identifies the name of the list being used in this response  |    | 
 |3biv | Describes what the data contained in the list represent in your program |    |
