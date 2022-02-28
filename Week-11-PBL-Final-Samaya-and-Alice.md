@@ -1,3 +1,12 @@
+## Pair Evaluation on Create Task Project
+* [Wiki/Jekyll page with design ideas and usage](https://github.com/samayass/flask_portfolio/wiki/Create-Task-Plan:-Samaya-&-Alice)
+* [Create Performance Task PBL feature](http://studyowl.tk:8080/test/)
+* [Final committed program code showing algorithms written in JS/Python](https://github.com/samayass/flask_portfolio/blob/main/templates/test.html)
+* Written responses to all the prompts in the performance task
+* 1min video that meets CB create task requirements <br>
+[Alice's 1 min video](https://drive.google.com/file/d/1kvA_-VCZurnvyExU38HM8dVdbWspnsNv/view?usp=sharing) <br>
+[Samaya's 1 min video](https://www.loom.com/share/e7238a15108f4699ac0733cf30d6df3f)
+
 
 ## Team Final Grading (Live Review)
 | Requirements | Tangible | Explanation|
@@ -29,11 +38,5 @@
 |3diii |Identifies the result of each call  |Result of the first call: The result of this called function is that the gameOver function will be equal to  true meaning the user has won the game or the colors of tiles would change accordingly.<br> Result of the second call:    |
 
 
-## Pair Evaluation on Create Task Project
-* [Wiki/Jekyll page with design ideas and usage](https://github.com/samayass/flask_portfolio/wiki/Create-Task-Plan:-Samaya-&-Alice)
-* [Create Performance Task PBL feature](http://studyowl.tk:8080/test/)
-* [Final committed program code showing algorithms written in JS/Python](https://github.com/samayass/flask_portfolio/blob/main/templates/test.html)
-* Written responses to all the prompts in the performance task
-* 1min video that meets CB create task requirements <br>
-[Alice's 1 min video](https://drive.google.com/file/d/1kvA_-VCZurnvyExU38HM8dVdbWspnsNv/view?usp=sharing) <br>
-[Samaya's one min video](https://www.loom.com/share/e7238a15108f4699ac0733cf30d6df3f)
+## Runtime Features Shown in 1 Minute Video
+* [video](https://drive.google.com/file/d/1wRu4-P35z-UoQ7s7x9l4Z7W3cBt3al4N/view?usp=sharing)
