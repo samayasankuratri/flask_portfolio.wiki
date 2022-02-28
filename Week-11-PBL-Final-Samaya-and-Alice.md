@@ -30,8 +30,8 @@
 
 
 ## Pair Evaluation on Create Task Project
-* Wiki/Jekyll page with design ideas and usage
-* Create Performance Task PBL feature
-* Final committed program code showing algorithms written in JS/Python
+* [Wiki/Jekyll page with design ideas and usage](https://github.com/samayass/flask_portfolio/wiki/Create-Task-Plan:-Samaya-&-Alice)
+* [Create Performance Task PBL feature](http://studyowl.tk:8080/test/)
+* [Final committed program code showing algorithms written in JS/Python](https://github.com/samayass/flask_portfolio/blob/main/templates/test.html)
 * [Written responses to all the prompts in the performance task](https://github.com/samayass/flask_portfolio/wiki/Week-11-PBL-Final-Samaya-and-Alice)
 * 1min video that meets CB create task requirements 
