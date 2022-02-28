@@ -3,7 +3,7 @@
 * [Create Performance Task PBL feature](http://studyowl.tk:8080/test/)
 * [Final committed program code showing algorithms written in JS/Python](https://github.com/samayass/flask_portfolio/blob/main/templates/test.html)
 * Written responses to all the prompts in the performance task
-* 1min video that meets CB create task requirements <br>
+* 1 min video that meets CB create task requirements <br>
 [Alice's 1 min video](https://drive.google.com/file/d/1kvA_-VCZurnvyExU38HM8dVdbWspnsNv/view?usp=sharing) <br>
 [Samaya's 1 min video](https://www.loom.com/share/e7238a15108f4699ac0733cf30d6df3f)
 
