@@ -6,7 +6,7 @@
 |Sassy / Bootstrap |[sassy](https://github.com/samayass/flask_portfolio/blob/main/static/css/mode.scss) [bootstrap](https://github.com/samayass/flask_portfolio/blob/d5d116bf559ca47c0b71ec9523739417c8b1afdd/tools/templates/tools/notepad.html#L6-L12)|Sassy was used to style light mode and dark mode on multiple pages throughout our study owl website. It was more efficient because one scss file formatted the switch of colors on the homepage, and a few of the about us pages. While you could do individual css styling for each page, sassy made it easier to do them all at once in less lines of code. One place that bootstrap was used was in the notepad feature page. A predefined bootstrap button style was used instead of styling the button from scratch.  |
 |Blueprint illustration/demonstration | [routing pages with blueprint tangible](https://github.com/samayass/flask_portfolio/blob/d5d116bf559ca47c0b71ec9523739417c8b1afdd/tools/tools.py#L3-L7)|Blueprints were used to organize the routing of all the files/pages of the website. Instead of routing all of the pages through main.py. the pages related to study tools were routed through a blueprint in a file called tools.py. The files related to the CRUD async database were routed through a blueprint inside a file called app_crud.py.  The about us pages were routed through a blueprint in a file called homepages.py. The tangible is one example of a blueprint out of these three.  |
 |CRUD Async Operation - runtime and understanding of JavaScript and Fetch| | |
-|Individual PBL MVC feature/commits showing algorithms written in JS/Python | |Alice’s individual PBL MVC feature a notepad feature that displays different sticky notes from a notepad where the user can type customized messages.   |
+|Individual PBL MVC feature/commits showing algorithms written in JS/Python |[notepad(Alice)](http://studyowl.tk:8080/tools/notepad/) |Alice’s individual PBL MVC feature a notepad feature that displays different sticky notes from a notepad where the user can type customized messages.   |
 
 
 ## Written Response Questions for Create Task - Word Guess
@@ -35,3 +35,4 @@
 * [Final committed program code showing algorithms written in JS/Python](https://github.com/samayass/flask_portfolio/blob/main/templates/test.html)
 * [Written responses to all the prompts in the performance task](https://github.com/samayass/flask_portfolio/wiki/Week-11-PBL-Final-Samaya-and-Alice)
 * 1min video that meets CB create task requirements 
+[alice's 1 min video](https://drive.google.com/file/d/1kvA_-VCZurnvyExU38HM8dVdbWspnsNv/view?usp=sharing)
