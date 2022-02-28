@@ -12,7 +12,7 @@
 ## Written Response Questions for Create Task - Word Guess
 | Number | Question| Answer|
 | ----     |    ----   |    ----     |
-|3ai |Describes the overall purpose of the program  |    |
+|3ai |Describes the overall purpose of the program  |  Our game is called Word Guess, it is played for entertainment and to help a student take a much needed break after studying and using the other features of our website.  |
 |3aii |Describes what functionality of the program is demonstrated in the video |    |
 |3aiii | Describes the input and output of the program demonstrated in the video  |    |
 |3bi |The first program code segment must show how data have been stored in the list.  |    |
