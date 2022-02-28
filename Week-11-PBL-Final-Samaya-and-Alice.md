@@ -4,7 +4,7 @@
 | ----     |    ----   |    ----     |
 |PBL theme consistent through project and described in Github Pages |[PBL Theme Wiki](https://github.com/samayass/flask_portfolio/wiki/Design-Lead---Wiki-Theme)<br>[Jekyll Page](https://samayass.github.io/flask_portfolio/) ||
 |Sassy / Bootstrap | | |
-|Blueprint illustration/demonstration | | |
+|Blueprint illustration/demonstration | [routing pages with blueprint tangible](https://github.com/samayass/flask_portfolio/blob/d5d116bf559ca47c0b71ec9523739417c8b1afdd/tools/tools.py#L3-L7)| |
 |CRUD Async Operation - runtime and understanding of JavaScript and Fetch| | |
 |Individual PBL MVC feature/commits showing algorithms written in JS/Python | | |
 
