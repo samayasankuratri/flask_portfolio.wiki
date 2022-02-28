@@ -1,4 +1,6 @@
-[deployed website](http://studyowl.tk:8080)
+
+[Deployed Website](http://studyowl.tk:8080/) <br>
+[Deployment Policies](https://github.com/samayass/flask_portfolio/wiki/Deployment-Guide)
 ## Pair Evaluation on Create Task Project
 * [Wiki/Jekyll page with design ideas and usage](https://github.com/samayass/flask_portfolio/wiki/Create-Task-Plan:-Samaya-&-Alice)
 * [Create Performance Task PBL feature](http://studyowl.tk:8080/test/)
