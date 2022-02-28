@@ -16,7 +16,7 @@
 |3aii |Describes what functionality of the program is demonstrated in the video |    |
 |3aiii | Describes the input and output of the program demonstrated in the video  |In the video 5 letter word inputs are given by a single player into one of the six rows to see if it will match with the chosen word. The output depends on what letters the user inputs, if the word inputted is not valid the program will output the message saying "word is not in list". If the word is valid the program will output different colors for different tiles. If the player guesses the correct word in six tries all the tiles will turn green, and if the user does not guess the word in six tries the word will be displayed on the screen. |
 |3bi |The first program code segment must show how data have been stored in the list.  |``var wordList = ["cigar", "rebut", "sissy", "humph", "awake", "blush", "focal", "evade", "naval", "serve",...]``|
-|3bii |The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.  |    |
+|3bii |The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.  |  |
 |3biii| Identifies the name of the list being used in this response  |    | 
 |3biv | Describes what the data contained in the list represent in your program |    |
 |3bv | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list   |    |
