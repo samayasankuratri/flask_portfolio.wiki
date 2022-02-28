@@ -12,7 +12,7 @@
 ## Written Response Questions for Create Task - Word Guess
 | Number | Question| Answer|
 | ----     |    ----   |    ----     |
-|3ai |Describes the overall purpose of the program  |  Our game is called Word Guess, it is played for entertainment and to help a student take a much needed break after studying and using the other features of our website.  |
+|3ai |Describes the overall purpose of the program  | While there are many features to help students focus, the Studyowl team believes that hard word should be balanced with small breaks to give the brain time to reset. This learning strategy will be implemented in a BreakRoom which directly compliments our StudyRoom. Inside the break room is our game called Word Guess, it is played for entertainment and will help to stimulate the students' minds so that they can improve their logic and reasoning skills even while not studying.   |
 |3aii |Describes what functionality of the program is demonstrated in the video |    |
 |3aiii | Describes the input and output of the program demonstrated in the video  |    |
 |3bi |The first program code segment must show how data have been stored in the list.  |    |
