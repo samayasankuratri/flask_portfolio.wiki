@@ -55,4 +55,4 @@ Algorithm implementation
 |3civ |Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.  |         | 
 |3di |Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.  |The first call is the return function and the second call function is the get element id that allows the procedure to run through the if statements and submit which member of the band you are.|
 |3dii |Describes what condition(s) is being tested by each call to the procedure   |    |
-|3diii |Identifies the result of each call  |    |
+|3diii |Identifies the result of each call  |The result of the calls is the |
