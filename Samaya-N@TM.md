@@ -6,7 +6,6 @@ Technology is always evolving and changing, so being able to use the new advance
 <img src="https://user-images.githubusercontent.com/89225474/156941053-8cae9302-69cf-42b5-a4da-53fdd86ef88b.jpg" width="300" height="400" />
 <img src="https://user-images.githubusercontent.com/89225474/156941198-906435ea-2bbb-4d41-9edc-de19809ca7e1.jpg" width="300" height="400" />
 <img src="https://user-images.githubusercontent.com/89225474/156941169-0d669bbe-2ebf-4667-90b1-05be120eacc4.jpg" width="300" height="400" />
-<img src="https://user-images.githubusercontent.com/89225474/156941234-49b65d12-9906-435d-a0ab-a4cec262bbac.jpg" width="300" height="200" />
 
 
 
