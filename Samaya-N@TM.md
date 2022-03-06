@@ -3,7 +3,7 @@ Technology is always evolving and changing, so being able to use the new advance
 <img src="https://user-images.githubusercontent.com/89225474/156940926-dd298bee-cb04-4fe6-b797-773bc8bb644b.jpg" width="400" height="300" />
 <img src="https://user-images.githubusercontent.com/89225474/156941022-0d11282e-f922-4c3b-afc2-c2dbf4c6e484.jpg" width="400" height="300" />
 <img src="https://user-images.githubusercontent.com/89225474/156941100-afe374fc-9dd5-4c37-9a0c-917d1188bce9.jpg" width="400" height="300" />
-<img src="https://user-images.githubusercontent.com/89225474/156941053-8cae9302-69cf-42b5-a4da-53fdd86ef88b.jpg" width="300" height="400" />
+<img src="https://user-images.githubusercontent.com/89225474/156941337-57526734-c7f7-4d6b-93f3-946e35ad32c2.jpg" width="400" height="300" />
 <img src="https://user-images.githubusercontent.com/89225474/156941198-906435ea-2bbb-4d41-9edc-de19809ca7e1.jpg" width="300" height="400" />
 <img src="https://user-images.githubusercontent.com/89225474/156941169-0d669bbe-2ebf-4667-90b1-05be120eacc4.jpg" width="300" height="400" />
 
