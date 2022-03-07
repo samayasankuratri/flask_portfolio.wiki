@@ -1,0 +1,11 @@
+**What can I do with Tech to improve mine or others education?**
+![IMG_4595](https://user-images.githubusercontent.com/89223922/156983117-d997414b-c55b-467b-9971-f5b47dfa8819.jpg)
+![IMG_4574](https://user-images.githubusercontent.com/89223922/156983131-0f970914-b84c-4cf9-bf58-f26aadb8ad9e.jpg)
+![IMG_4588](https://user-images.githubusercontent.com/89223922/156983135-2431a711-7a47-4c7a-bfe5-ee4a89e89537.jpg)
+![IMG_4591](https://user-images.githubusercontent.com/89223922/156983154-55c11737-a670-4774-96e6-887100b5835e.jpg)
+![IMG_4593](https://user-images.githubusercontent.com/89223922/156983157-a6b3c952-5b22-4d9c-a9ad-1cc3efe37a1b.jpg)
+![IMG_4594](https://user-images.githubusercontent.com/89223922/156983162-4e6d6705-15ea-4a44-9c6c-876cb91c808c.jpg)
+![IMG_4600](https://user-images.githubusercontent.com/89223922/156983165-b74d7c6d-c7a5-456f-b591-f663828ba498.jpg)
+![IMG_4601](https://user-images.githubusercontent.com/89223922/156983173-dd5d7e64-2c25-4a3f-8602-53ee2918ac4c.jpg)
+![IMG_4604](https://user-images.githubusercontent.com/89223922/156983176-348b6cba-ac4e-4572-81d7-8faa1d9b2bde.jpg)
+
