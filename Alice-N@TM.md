@@ -1,4 +1,7 @@
 **What can I do with Tech to improve mine or others education?**
+Technology grows very rapidly; it provides new opportunities and resources to learn. For example, it is now very quick and accessible to sign up for an online course to expand your knowledge. Additionally, learning can all be done from the comfort of your own home through technology like zoom and virtual/online textbooks. I can use tech to improve my own education through various different methods. On top of taking a virtual course, there are other options such as watching video tutorials to learn. There are also other tools such as khan academy 
+
+
 ![IMG_4595](https://user-images.githubusercontent.com/89223922/156983117-d997414b-c55b-467b-9971-f5b47dfa8819.jpg)
 ![IMG_4574](https://user-images.githubusercontent.com/89223922/156983131-0f970914-b84c-4cf9-bf58-f26aadb8ad9e.jpg)
 ![IMG_4588](https://user-images.githubusercontent.com/89223922/156983135-2431a711-7a47-4c7a-bfe5-ee4a89e89537.jpg)
